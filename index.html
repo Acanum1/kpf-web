@@ -10,15 +10,6 @@
 <link rel="alternate" hreflang="de" href="https://bevora.app/">
 <link rel="alternate" hreflang="en" href="https://bevora.app/en/">
 <link rel="alternate" hreflang="x-default" href="https://bevora.app/">
-<script>
-  // Bestätigungslinks von Supabase landen auf der Startseite → weiter zur Bestätigungsseite.
-  (function () {
-    var s = location.search + location.hash;
-    if (/[?#&](code|access_token|error|error_code|type)=/.test(s)) {
-      location.replace('bestaetigt.html' + location.search + location.hash);
-    }
-  })();
-</script>
 <style>
   :root {
     --bg:#FFF8F0; --bg2:#FCEFE2; --card:#FFFFFF; --ink:#2A1E2F; --muted:#6E6272; --line:#EADCCD;
